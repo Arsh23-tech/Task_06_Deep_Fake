@@ -1,4 +1,4 @@
-# Task 06 – Deep Fake
+# Task 06 – Synthetic Media Generation and Evaluation
 
 ## Project Overview
 
@@ -68,7 +68,7 @@ Generate an AI talking-avatar presentation using the same interview script.
 
 ## Audio Artifact
 
-* **File:** `media/AI_Generated_Interview_Audio.mp3`
+* **File:** `AI_Generated_Interview_Audio.mp3`
 
 ## Video Artifact
 
@@ -85,8 +85,7 @@ This limitation has been documented as part of the experimental process and is d
 # Repository Structure
 
 ```text
-Task_06_Synthetic_Media/
-
+Task_06_Deep_Fake/
 │
 ├── README.md
 ├── process_log.md
@@ -94,13 +93,10 @@ Task_06_Synthetic_Media/
 ├── detection_results.md
 ├── script.md
 │
-├── media/
-│   ├── AI_Generated_Interview_Audio.mp3
-│   └── AI_Generated_Interview_Video.mp4 (or HeyGen Share Link)
-│
 ├── screenshots/
 │   ├── elevenlabs_generation.png
-│   ├── heygen_generation.png
+│   ├── heygen_generation_1.png
+│   ├── heygen_generation_2.png
 │   └── ai_detector_result.png
 ```
 
