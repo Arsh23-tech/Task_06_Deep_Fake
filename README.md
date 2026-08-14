@@ -1,4 +1,4 @@
-# Task 06 – Synthetic Media Generation and Evaluation
+# Task 06 – Deep Fake
 
 ## Project Overview
 
